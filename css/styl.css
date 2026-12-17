@@ -1,0 +1,51 @@
+h1,h2,h3{
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+th{
+    background-color: navy;
+    color: white;
+}
+body {
+    margin: 0px; 
+    padding: 0px;
+}
+.hlavicka{
+    background-color: whitesmoke;
+    padding: 3px;
+}
+
+.telo {
+    padding: 3px;
+}
+
+#thlavicka {
+  background-color: navy;
+  color: white;
+  font-weight: bold;
+}
+
+tr:nth-child(odd){
+  background-color: whitesmoke;
+}
+
+tr:nth-child(even){
+  background-color: white;
+}
+
+.collapsed {
+  display: none;
+}
+
+.expanded {}
+
+.hide {
+  font-weight: bold;
+  color: blue;
+  cursor: pointer;
+}
+
+#chyba{
+  background-color: red;
+  color: white;
+}
