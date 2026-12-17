@@ -25,8 +25,11 @@ Kde, co najít:
 
 ## Plán
 
-Současná myšlenka pro "vývoj" je připravit projekt pro zveřejnění na GitHub. Pro tyto účely potřebujeme:
-- nastavit pro projekt .gitignore
-- podle `konf.php` udělat šablonu konfigurace do `install/konf.php`
-- do složky `install/` přidat instrukce pro nastavení prostředí
-- na základě informací v tomto souporu přiravit základní `README.md`  
+Připravujeme novou verzi. Ta by měla pracovat diametrálně odlišně. Vzhledem k tomu, že to rozhraní pro běžného uživatele je veřejně přístupné, vlastně není důvod, aby se používalo PHP. Pro verzi 3 by šlo vytvořit úplně novou HTML stránku, která vše bude dělat přímo v prohlížeči. Načtou se statická data o vlastnostech hrází uložená v souborech JSONL a pomocí JavaScriptu se pak dá dohromady ovládání celé aplikace.
+
+- JSON data jsou v data/
+- nová webová aplikace bude v složce html/
+
+Původní PHP aplikaci zatím necháme být, resp. použijeme ji jako zdroj inspirace. 
+
+Administrátorské rozhraní zatím nebudeme řešit.
