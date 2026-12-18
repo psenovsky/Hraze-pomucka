@@ -1,0 +1,632 @@
+[
+  {
+    "IDOpatreni": 1,
+    "IDVlastnosti": 1,
+    "kvantifikace": 52
+  },
+  {
+    "IDOpatreni": 1,
+    "IDVlastnosti": 2,
+    "kvantifikace": 2.06
+  },
+  {
+    "IDOpatreni": 1,
+    "IDVlastnosti": 3,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 1,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.5
+  },
+  {
+    "IDOpatreni": 2,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 2,
+    "IDVlastnosti": 6,
+    "kvantifikace": 6800
+  },
+  {
+    "IDOpatreni": 2,
+    "IDVlastnosti": 7,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 2,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.25
+  },
+  {
+    "IDOpatreni": 2,
+    "IDVlastnosti": 21,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 3,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 3,
+    "IDVlastnosti": 6,
+    "kvantifikace": 9000
+  },
+  {
+    "IDOpatreni": 3,
+    "IDVlastnosti": 7,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 3,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.3
+  },
+  {
+    "IDOpatreni": 3,
+    "IDVlastnosti": 23,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 4,
+    "IDVlastnosti": 3,
+    "kvantifikace": 6
+  },
+  {
+    "IDOpatreni": 4,
+    "IDVlastnosti": 7,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 4,
+    "IDVlastnosti": 12,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 4,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.03
+  },
+  {
+    "IDOpatreni": 6,
+    "IDVlastnosti": 3,
+    "kvantifikace": 4
+  },
+  {
+    "IDOpatreni": 6,
+    "IDVlastnosti": 8,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 6,
+    "IDVlastnosti": 13,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 6,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.06
+  },
+  {
+    "IDOpatreni": 7,
+    "IDVlastnosti": 3,
+    "kvantifikace": 4
+  },
+  {
+    "IDOpatreni": 7,
+    "IDVlastnosti": 8,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 7,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.08
+  },
+  {
+    "IDOpatreni": 7,
+    "IDVlastnosti": 26,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 8,
+    "IDVlastnosti": 3,
+    "kvantifikace": 4
+  },
+  {
+    "IDOpatreni": 8,
+    "IDVlastnosti": 8,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 8,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.9
+  },
+  {
+    "IDOpatreni": 8,
+    "IDVlastnosti": 27,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 20,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 28,
+    "kvantifikace": 32
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 32,
+    "kvantifikace": 13
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 33,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 34,
+    "kvantifikace": 8
+  },
+  {
+    "IDOpatreni": 9,
+    "IDVlastnosti": 35,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 20,
+    "kvantifikace": 3.5
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 29,
+    "kvantifikace": 27
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 32,
+    "kvantifikace": 11
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 33,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 34,
+    "kvantifikace": 12
+  },
+  {
+    "IDOpatreni": 10,
+    "IDVlastnosti": 35,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 20,
+    "kvantifikace": 4.5
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 30,
+    "kvantifikace": 23
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 32,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 33,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 34,
+    "kvantifikace": 16
+  },
+  {
+    "IDOpatreni": 11,
+    "IDVlastnosti": 35,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 20,
+    "kvantifikace": 5.3
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 31,
+    "kvantifikace": 20
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 32,
+    "kvantifikace": 9
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 33,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 34,
+    "kvantifikace": 20
+  },
+  {
+    "IDOpatreni": 12,
+    "IDVlastnosti": 35,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 13,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 13,
+    "IDVlastnosti": 11,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 13,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.2
+  },
+  {
+    "IDOpatreni": 13,
+    "IDVlastnosti": 36,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 14,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 14,
+    "IDVlastnosti": 11,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 14,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.2
+  },
+  {
+    "IDOpatreni": 14,
+    "IDVlastnosti": 37,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 15,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 15,
+    "IDVlastnosti": 11,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 15,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.2
+  },
+  {
+    "IDOpatreni": 15,
+    "IDVlastnosti": 38,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 16,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 16,
+    "IDVlastnosti": 11,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 16,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.2
+  },
+  {
+    "IDOpatreni": 16,
+    "IDVlastnosti": 39,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 17,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 17,
+    "IDVlastnosti": 11,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 17,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.2
+  },
+  {
+    "IDOpatreni": 17,
+    "IDVlastnosti": 40,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 18,
+    "IDVlastnosti": 3,
+    "kvantifikace": 5
+  },
+  {
+    "IDOpatreni": 18,
+    "IDVlastnosti": 6,
+    "kvantifikace": 19000
+  },
+  {
+    "IDOpatreni": 18,
+    "IDVlastnosti": 7,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 18,
+    "IDVlastnosti": 18,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 18,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.1
+  },
+  {
+    "IDOpatreni": 19,
+    "IDVlastnosti": 3,
+    "kvantifikace": 6
+  },
+  {
+    "IDOpatreni": 19,
+    "IDVlastnosti": 19,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 19,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.05
+  },
+  {
+    "IDOpatreni": 19,
+    "IDVlastnosti": 41,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 20,
+    "IDVlastnosti": 6,
+    "kvantifikace": 16000
+  },
+  {
+    "IDOpatreni": 20,
+    "IDVlastnosti": 7,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 20,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.6
+  },
+  {
+    "IDOpatreni": 20,
+    "IDVlastnosti": 24,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 21,
+    "IDVlastnosti": 1,
+    "kvantifikace": 104
+  },
+  {
+    "IDOpatreni": 21,
+    "IDVlastnosti": 2,
+    "kvantifikace": 4.14
+  },
+  {
+    "IDOpatreni": 21,
+    "IDVlastnosti": 3,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 21,
+    "IDVlastnosti": 20,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 22,
+    "IDVlastnosti": 1,
+    "kvantifikace": 103
+  },
+  {
+    "IDOpatreni": 22,
+    "IDVlastnosti": 2,
+    "kvantifikace": 4.1
+  },
+  {
+    "IDOpatreni": 22,
+    "IDVlastnosti": 3,
+    "kvantifikace": 10
+  },
+  {
+    "IDOpatreni": 22,
+    "IDVlastnosti": 20,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 23,
+    "IDVlastnosti": 2,
+    "kvantifikace": 3.75
+  },
+  {
+    "IDOpatreni": 23,
+    "IDVlastnosti": 3,
+    "kvantifikace": 4
+  },
+  {
+    "IDOpatreni": 23,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 23,
+    "IDVlastnosti": 15,
+    "kvantifikace": 150
+  },
+  {
+    "IDOpatreni": 23,
+    "IDVlastnosti": 20,
+    "kvantifikace": 1.7
+  },
+  {
+    "IDOpatreni": 24,
+    "IDVlastnosti": 2,
+    "kvantifikace": 7.65
+  },
+  {
+    "IDOpatreni": 24,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 24,
+    "IDVlastnosti": 4,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 24,
+    "IDVlastnosti": 15,
+    "kvantifikace": 306
+  },
+  {
+    "IDOpatreni": 24,
+    "IDVlastnosti": 20,
+    "kvantifikace": 2.5
+  },
+  {
+    "IDOpatreni": 25,
+    "IDVlastnosti": 3,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 25,
+    "IDVlastnosti": 6,
+    "kvantifikace": 6570
+  },
+  {
+    "IDOpatreni": 25,
+    "IDVlastnosti": 7,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 25,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.25
+  },
+  {
+    "IDOpatreni": 25,
+    "IDVlastnosti": 22,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 26,
+    "IDVlastnosti": 3,
+    "kvantifikace": 6
+  },
+  {
+    "IDOpatreni": 26,
+    "IDVlastnosti": 7,
+    "kvantifikace": 2
+  },
+  {
+    "IDOpatreni": 26,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.06
+  },
+  {
+    "IDOpatreni": 26,
+    "IDVlastnosti": 25,
+    "kvantifikace": 1
+  },
+  {
+    "IDOpatreni": 27,
+    "IDVlastnosti": 1,
+    "kvantifikace": 9
+  },
+  {
+    "IDOpatreni": 27,
+    "IDVlastnosti": 3,
+    "kvantifikace": 3
+  },
+  {
+    "IDOpatreni": 27,
+    "IDVlastnosti": 6,
+    "kvantifikace": 162
+  },
+  {
+    "IDOpatreni": 27,
+    "IDVlastnosti": 20,
+    "kvantifikace": 0.25
+  }
+]
