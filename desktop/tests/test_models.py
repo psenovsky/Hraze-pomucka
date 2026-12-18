@@ -31,8 +31,12 @@ def test_load_and_detect(filename: str, key: str, count: int) -> None:
     assert not dataset.jsonl
 
 
-def test_load_jsonl() -> None:
-    dataset = load_dataset(DATA_DIR / "jednotky.jsonl")
+def test_load_jsonl(tmp_path: Path) -> None:
+    source = load_dataset(DATA_DIR / "jednotky.v3.json")
+    target = tmp_path / "jednotky.jsonl"
+    save_dataset(source, source.records, target)
+
+    dataset = load_dataset(target)
     assert dataset.schema.key == "jednotky"
     assert dataset.jsonl
     assert len(dataset.records) == 6
