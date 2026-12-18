@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pomůcka pro volbu protipovodňových opatření</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Verze 3 &middot; statická webová aplikace</p>
+      <h1>Pomůcka pro volbu protipovodňových opatření</h1>
+      <p class="lead">Výpočet zdrojových potřeb pro dočasná protipovodňová opatření podle typu hráze, délky a výšky.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Vstupní údaje</h2>
+      <form id="calc-form" novalidate>
+        <div class="field">
+          <label for="opatreni">Typ protipovodňového opatření</label>
+          <select id="opatreni" name="opatreni">
+            <option value="">Načítám data…</option>
+          </select>
+          <p class="help" id="opatreni-meta"></p>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="delka">Délka hráze [m]</label>
+            <input id="delka" name="delka" type="text" inputmode="decimal" placeholder="např. 100" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="vyska">Výška hráze [m]</label>
+            <input id="vyska" name="vyska" type="text" inputmode="decimal" placeholder="např. 1,5" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Spočítat potřeby</button>
+          <span class="muted small">Desetinná čárka i tečka jsou podporovány.</span>
+        </div>
+        <p id="form-error" class="message error" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel" id="result-panel" aria-live="polite">
+      <h2>Doporučení / zdrojové potřeby</h2>
+      <div id="result">
+        <p class="muted">Vyberte opatření, zadejte délku a výšku hráze a spusťte výpočet.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Dokumentace vybraného opatření</h2>
+      <div id="doc">
+        <p class="muted">Dokumentace se zobrazí po výběru opatření.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data jsou načítána ze statických souborů <code>html/data/*.v3.json</code>. Výpočet probíhá celé v prohlížeči.</p>
+      <p class="muted small">Původní projekt vznikl za podpory <a href="https://www.tacr.cz">TAČR</a> (projekt PAMM, TA01021374). Tato verze je statická (v3) bez serverové části.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
