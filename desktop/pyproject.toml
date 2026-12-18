@@ -1,7 +1,7 @@
 [project]
 name = "desktop"
 version = "0.1.0"
-description = "Add your description here"
+description = "GUI editor datových souborů v3 pro aplikaci Hraze"
 readme = "README.md"
 authors = [
     { name = "Pavel Šenovský", email = "pavel.senovsky@vsb.cz" }
@@ -13,6 +13,11 @@ dependencies = [
 
 [project.scripts]
 desktop = "desktop:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.17,<0.14.0"]

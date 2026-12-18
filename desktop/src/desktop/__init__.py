@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from desktop!")
+"""Editor statických dat webové aplikace Hraze."""
+
+from .app import main
+
+__all__ = ["main"]
