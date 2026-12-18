@@ -1,0 +1,19 @@
+[project]
+name = "desktop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pavel Šenovský", email = "pavel.senovsky@vsb.cz" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyqt6>=6.12.1",
+]
+
+[project.scripts]
+desktop = "desktop:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"

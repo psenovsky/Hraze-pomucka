@@ -23,7 +23,7 @@ Kde, co najít:
 - konf.php - skript s konfigurací prostředí - *nesmí jít do repozitáře Git*
 - docasna_opatreni_pomucka.pdf - manuál programu
 
-## Plán
+## Plán - web klient [HOTOVO]
 
 Připravujeme novou verzi. Ta by měla pracovat diametrálně odlišně. Vzhledem k tomu, že to rozhraní pro běžného uživatele je veřejně přístupné, vlastně není důvod, aby se používalo PHP. Pro verzi 3 by šlo vytvořit úplně novou HTML stránku, která vše bude dělat přímo v prohlížeči. Načtou se statická data o vlastnostech hrází uložená v souborech JSONL a pomocí JavaScriptu se pak dá dohromady ovládání celé aplikace.
 
@@ -46,3 +46,15 @@ Administrátorské rozhraní zatím nebudeme řešit.
 - **Bezpečnost/provoz:** Statické hostování (jen HTML/CSS/JS + JSON) odstraní serverovou útočnou plochu (žádné PHP, DB, přihlášení, upload). Pole `popis` obsahuje důvěryhodný HTML spravovaný autory (ne uživatelský vstup); při vykreslování s tím počítat (nevkládat neověřený obsah), aby nevzniklo XSS na klientu.
 - **Zachovat chování:** desetinná tečka/čárka ve vstupu, neškálování „Času“, filtrování podle `max_vyska`, zobrazení dokumentace (`popis`) vybraného opatření a přepočet při změně typu.
 - **Kompromis:** Bez administrátorského rozhraní se změny dat dělají úpravou JSON souborů a novým nasazením, což je pro bezúdržbové provozování přijatelná výměna.
+
+## Plán - JSONL editor
+
+Klientsou část bude tvořit jednoduchý JSONL editor pro `*.v3.json` napsaný v Python. Projekt bude používat GUI s použitím pyqt6. Stačila by jednoduchá jednoformulářová aplikace pro soubory `opatreni.v3.json`, `vlastnosti.v3.json`, `jednotky.v3.json`, `opatrenivlastnosti.v3.json`. 
+
+Struktura těchto souborů se nebude měnit, může ale být potřeba doplnit položky nové do těchto souborů, nebo změnit stávající.
+
+Po načtení souboru by měla proběhnout strukturální analýza obsahu JSON s cílem zjistit, který z výše uvedených souborů je editován. Formulář by se měl nabídnout takový, aby odpovídal danému typu JSON.
+
+Složky
+- `html/data/` - jsou všechny `*.v3.json` soubory
+- `desktop/` - bude obsahovat samotnou Python aplikaci
