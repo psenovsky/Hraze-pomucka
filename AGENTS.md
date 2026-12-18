@@ -58,3 +58,5 @@ Po načtení souboru by měla proběhnout strukturální analýza obsahu JSON s 
 Složky
 - `html/data/` - jsou všechny `*.v3.json` soubory
 - `desktop/` - bude obsahovat samotnou Python aplikaci
+
+Projekt Python používá package manager uv.

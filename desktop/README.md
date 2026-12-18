@@ -20,6 +20,9 @@ uv run desktop
 3. Záznam vyberte v levém seznamu, upravte vpravo a změny se hned promítnou
    do seznamu. Tlačítky **Přidat záznam** / **Smazat záznam** mění počet
    položek. U souborů s jedním ID se nové ID vygeneruje jako `max + 1`.
+   Krátká pole jsou seskupena nahoře, víceřádkový popis (u opatření HTML
+   zdroj) zabírá celou šířku a zbylou výšku formuláře – při změně velikosti
+   okna se automaticky přizpůsobí.
 4. **Uložit** (`Ctrl+S`) zapíše změny do původního souboru, **Uložit jako…**
    (`Ctrl+Shift+S`) dovolí zvolit jiný soubor. Formát výstupu se řídí
    příponou (`.json` = pole objektů, `.jsonl` = jeden objekt na řádek).

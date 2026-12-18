@@ -18,6 +18,7 @@ from PyQt6.QtWidgets import (
     QMessageBox,
     QPushButton,
     QScrollArea,
+    QSizePolicy,
     QSpinBox,
     QSplitter,
     QTextEdit,
@@ -78,7 +79,9 @@ class MainWindow(QMainWindow):
         self._list.currentRowChanged.connect(self._select_record)
 
         form_container = QWidget()
-        self._form_layout = QFormLayout(form_container)
+        form_container.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
+        self._form_root_layout = QVBoxLayout(form_container)
+        self._form_root_layout.setContentsMargins(8, 8, 8, 8)
         form_scroll = QScrollArea()
         form_scroll.setWidgetResizable(True)
         form_scroll.setWidget(form_container)
@@ -130,28 +133,52 @@ class MainWindow(QMainWindow):
             widget = QTextEdit()
             widget.setAcceptRichText(False)
             widget.setMinimumHeight(180)
+            widget.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
             return widget
         return QLineEdit()
 
-    def _rebuild_form(self) -> None:
-        while self._form_layout.count():
-            item = self._form_layout.takeAt(0)
+    def _clear_form(self) -> None:
+        """Odstraní z formuláře všechny widgety i vložené layouty."""
+        while self._form_root_layout.count():
+            item = self._form_root_layout.takeAt(0)
+            child_layout = item.layout()
+            while child_layout is not None and child_layout.count():
+                child_item = child_layout.takeAt(0)
+                child_widget = child_item.widget()
+                if child_widget is not None:
+                    child_widget.deleteLater()
             widget = item.widget()
             if widget is not None:
                 widget.deleteLater()
         self._field_widgets.clear()
 
+    def _rebuild_form(self) -> None:
+        self._clear_form()
         if self._dataset is None:
             return
 
+        fields_layout: QFormLayout | None = None
         for spec in self._dataset.schema.fields:
             widget = self._make_widget(spec)
             self._field_widgets[spec.name] = widget
-            self._form_layout.addRow(spec.label, widget)
+
+            if spec.multiline:
+                # Delší text (zejména HTML popis opatření) dostane celou šířku
+                # a zbylou výšku formuláře; při změně velikosti okna se roztáhne.
+                fields_layout = None
+                label = QLabel(spec.label)
+                label.setBuddy(widget)
+                self._form_root_layout.addWidget(label)
+                self._form_root_layout.addWidget(widget, stretch=1)
+            else:
+                if fields_layout is None:
+                    fields_layout = QFormLayout()
+                    fields_layout.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.AllNonFixedFieldsGrow)
+                    self._form_root_layout.addLayout(fields_layout)
+                fields_layout.addRow(spec.label, widget)
+
             if isinstance(widget, (QSpinBox, QDoubleSpinBox)):
                 widget.valueChanged.connect(self._on_field_changed)
-            elif isinstance(widget, QTextEdit):
-                widget.textChanged.connect(self._on_field_changed)
             else:
                 widget.textChanged.connect(self._on_field_changed)
 
