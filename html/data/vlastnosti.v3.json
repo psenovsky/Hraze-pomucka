@@ -1,0 +1,230 @@
+[
+  {
+    "IDVlastnosti": 1,
+    "vlastnost": "Pytel",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 2,
+    "vlastnost": "Písek",
+    "IDJednotka": 2,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 3,
+    "vlastnost": "Osoba",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 4,
+    "vlastnost": "Násypné zařízení",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 5,
+    "vlastnost": "Vak",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 6,
+    "vlastnost": "Voda",
+    "IDJednotka": 4,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 7,
+    "vlastnost": "Čerpadlo na vodu",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 8,
+    "vlastnost": "Kompresor",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 10,
+    "vlastnost": "Mobilní manipulační technika",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 11,
+    "vlastnost": "Nákladní vůz s jeřábovým ramenem",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 12,
+    "vlastnost": "Hrazení pro plnění vodou nebo inertním mat.-1.1 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 13,
+    "vlastnost": "Hrazení pro plnění vzhuchem - TW50",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 15,
+    "vlastnost": "Tandemový pytel",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 16,
+    "vlastnost": "Bariéra z ohýbaných profilů (plech)",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 18,
+    "vlastnost": "Dvoukomorová bariéra pro plnění vodou",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 19,
+    "vlastnost": "Hradidlo pro K-systém",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 20,
+    "vlastnost": "Čas",
+    "IDJednotka": 5,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 21,
+    "vlastnost": "Pryžotextilní vak - typ A (délka 5 m)",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 22,
+    "vlastnost": "Pryžotextilní vak - typ B (délka 5 m)",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 23,
+    "vlastnost": "Pryžotextilní vak - typ C120 (délka 5 m)",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 24,
+    "vlastnost": "Pryžotextilní vak - typ C140 (délka 5 m)",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 25,
+    "vlastnost": "Hrazení pro plnění vodou nebo inertním mat.-2.1 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 26,
+    "vlastnost": "Hrazení pro plnění vzduchem - TW75",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 27,
+    "vlastnost": "Hrazení pro plnění vzduchem - TW100",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 28,
+    "vlastnost": "Velkoobjemový vak - výška 1 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 29,
+    "vlastnost": "Velkoobjemový vak - výška 1.2 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 30,
+    "vlastnost": "Velkoobjemový vak - výška 1.4 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 31,
+    "vlastnost": "Velkoobjemový vak - výška 1.6 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 32,
+    "vlastnost": "Samovazný pytel",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 33,
+    "vlastnost": "Fólie",
+    "IDJednotka": 6,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 34,
+    "vlastnost": "Písek, štěrk, staveb. suť, apod.",
+    "IDJednotka": 7,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 35,
+    "vlastnost": "Vysokozdvižný vozík",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 36,
+    "vlastnost": "Prefabrikované betonové zábrany - 0.5 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 37,
+    "vlastnost": "Prefabrikované betonové zábrany - 0.65 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 38,
+    "vlastnost": "Prefabrikované betonové zábrany - 0.8 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 39,
+    "vlastnost": "Prefabrikované betonové zábrany - 1 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 40,
+    "vlastnost": "Prefabrikované betonové zábrany - 1.2 m",
+    "IDJednotka": 1,
+    "popis": null
+  },
+  {
+    "IDVlastnosti": 41,
+    "vlastnost": "K - systém",
+    "IDJednotka": 1,
+    "popis": null
+  }
+]
